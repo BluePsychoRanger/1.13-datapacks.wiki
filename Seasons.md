@@ -53,4 +53,4 @@
    * To stay warm, find cover, wear a leather tunic, and stand near warm blocks: torch, lava, fire, magma block, glowstone, jack o lantern
 
 
-*In winter it can snow. During a snowstorm, it will rain and snow layers  will begin to form in a 64 block radius around all players. The snow layers will disappear after 5 minutes.
+*In winter it can snow. During a snowstorm, it will rain and snow layers  will begin to form in a 128 block radius around all players. The snow layers will disappear after 5 minutes.
