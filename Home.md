@@ -1,1 +1,1 @@
-Welcome to the 1.13-datapacks wiki!
+[Seasons](https://github.com/BluePsychoRanger/1.13-datapacks/wiki/Seasons)
